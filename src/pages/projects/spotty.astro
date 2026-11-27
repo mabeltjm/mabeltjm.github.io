@@ -19,7 +19,8 @@ const toc = [
 ];
 
 const people = Array.from({ length: 8 });
-const prototypeUrl = 'https://www.figma.com/proto/Hag2hdI6ZVglIiXJHtV4NZ/Spotify---iOS-UI-Kit-2024--Community-?node-id=2028-8302&t=OVb0PXl7LNBSODn9-0&scaling=min-zoom&content-scaling=fixed&page-id=18%3A255&starting-point-node-id=2028%3A8302';
+const lofiUrl = 'https://www.figma.com/proto/Hag2hdI6ZVglIiXJHtV4NZ/Spotify---iOS-UI-Kit-2024--Community-?node-id=2028-8302&t=OVb0PXl7LNBSODn9-0&scaling=min-zoom&content-scaling=fixed&page-id=18%3A255&starting-point-node-id=2028%3A8302';
+const prototypeUrl = 'https://www.figma.com/proto/Hag2hdI6ZVglIiXJHtV4NZ/Spotify---iOS-UI-Kit-2024--Community-?node-id=2276-9197&t=OVb0PXl7LNBSODn9-0&scaling=min-zoom&content-scaling=fixed&page-id=18%3A255&starting-point-node-id=2276%3A9197&show-proto-sidebar=1';
 ---
 
 <Layout
@@ -266,6 +267,7 @@ const prototypeUrl = 'https://www.figma.com/proto/Hag2hdI6ZVglIiXJHtV4NZ/Spotify
         <section class="cs-section" id="lofi">
           <span class="cs-label">Low-Fidelity Prototype</span>
           <h2>Testing the core loop</h2>
+          <a class="cs-btn is-outline" href={lofiUrl} target="_blank" rel="noopener">Open the lo-fi prototype in Figma <span aria-hidden="true">&#8599;</span></a>
         </section>
         <figure class="cs-figure">
           <img src={img('lofi-prototype.png')} alt="Four low-fidelity wireframes showing the Discover tab: a greeting with text input, a large avatar face above a recommendation carousel, the avatar reacting, and a refined results view, annotated with the research questions." loading="lazy" />
@@ -276,7 +278,7 @@ const prototypeUrl = 'https://www.figma.com/proto/Hag2hdI6ZVglIiXJHtV4NZ/Spotify
         <section class="cs-section" id="hifi">
           <span class="cs-label">High-Fidelity Prototype</span>
           <h2>What changed in high fidelity</h2>
-          <a class="cs-btn is-outline" href={prototypeUrl} target="_blank" rel="noopener">Open the clickable prototype in Figma <span aria-hidden="true">&#8599;</span></a>
+          <a class="cs-btn is-outline" href={prototypeUrl} target="_blank" rel="noopener">Open the hi-fi prototype in Figma <span aria-hidden="true">&#8599;</span></a>
         </section>
         <figure class="cs-figure">
           <img src={img('hifi-prototype.png')} alt="High-fidelity prototype, annotated with three changes: a reframed greeting ('what are you feeling right now?') to make it easier to respond, mood options to reduce cognitive load, and a smaller, less distracting avatar on the results screen." loading="lazy" />
