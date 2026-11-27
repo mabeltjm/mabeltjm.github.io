@@ -7,22 +7,24 @@ const img = (name: string) => `/images/spotty/${name}`;
 const toc = [
   ['overview', 'Overview'],
   ['problem', 'Problem'],
-  ['research', 'Research'],
   ['market', 'Market'],
   ['solution', 'Solution'],
   ['bet', 'Why this bet'],
   ['lofi', 'Lo-fi prototype'],
   ['hifi', 'Hi-fi prototype'],
   ['testing', 'Usability testing'],
-  ['metrics', 'Success metrics'],
   ['next', 'Next steps'],
+  ['metrics', 'Success metrics'],
   ['learnings', 'What I learned'],
 ];
+
+const people = Array.from({ length: 8 });
+const prototypeUrl = 'https://www.figma.com/proto/Hag2hdI6ZVglIiXJHtV4NZ/Spotify---iOS-UI-Kit-2024--Community-?node-id=2028-8302&t=OVb0PXl7LNBSODn9-0&scaling=min-zoom&content-scaling=fixed&page-id=18%3A255&starting-point-node-id=2028%3A8302';
 ---
 
 <Layout
-  title="Spotty: Discovery Mode — Mabel"
-  description="Case study: designing a conversational music discovery feature for Spotify."
+  title="Spotty — Mabel"
+  description="Case study: Spotty, a conversational music companion that helps Spotify listeners discover new music by saying how they feel."
 >
   <Fragment slot="head">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet" />
@@ -32,12 +34,20 @@ const toc = [
 
     <!-- ===== Hero ===== -->
     <header class="cs-hero">
-      <p class="cs-eyebrow">Case Study &middot; Spotty: Discovery Mode for Spotify</p>
-      <div class="cs-title-row">
-        <h1>Helping listeners discover new music <span class="cs-scribble">through conversation.</span></h1>
-        <img class="cs-mascot" src={img('spotty-head.png')} alt="Spotty, a smiling avatar with green hair, a mustache, and headphones" width="223" height="251" />
+      <div class="cs-hero-grid">
+        <div class="cs-hero-text">
+          <p class="cs-eyebrow">Case Study &middot; Spotty for Spotify</p>
+          <h1>Helping listeners discover new music <span class="cs-scribble">through conversation.</span></h1>
+          <div class="cs-meet">
+            <img class="cs-mascot" src={img('spotty-head.png')} alt="Spotty, a smiling avatar with green hair, a mustache, and headphones" width="223" height="251" />
+            <p><strong>Meet Spotty</strong>, a music companion inside Spotify. Tell Spotty how you feel, and get a small batch of fresh songs that fit the moment.</p>
+          </div>
+          <a class="cs-btn" href={prototypeUrl} target="_blank" rel="noopener">Try the prototype <span aria-hidden="true">&#8599;</span></a>
+        </div>
+        <div class="cs-hero-phone">
+          <img src={img('screens/hero.png')} alt="Spotty greeting the listener: 'Hey Anna, what are you feeling right now?' with suggestions like 'Something mellow to help me unwind and focus'." width="574" height="690" />
+        </div>
       </div>
-      <p class="cs-lede">A conversational music companion that helps listeners find new music that matches their mood, just by saying how they feel.</p>
 
       <dl class="cs-meta">
         <div>
@@ -84,68 +94,76 @@ const toc = [
               <p>Picks loop the same sound and miss how you feel right now.</p>
             </div>
             <div class="cs-compare-card is-new">
-              <span class="cs-compare-tag">Discovery Mode</span>
-              <p>Tell Spotty how you feel and get a fresh batch of songs, refined through conversation.</p>
+              <span class="cs-compare-tag">With Spotty</span>
+              <p>Say how you feel and get a fresh batch of songs, refined through conversation.</p>
             </div>
           </div>
 
-          <p class="cs-summary">Our team of 4 PMs designed <strong>Discovery Mode</strong>, a conversational music companion inside Spotify. I worked on user research, competitive analysis, UX flows, and prototyping.</p>
+          <p class="cs-summary">Our team of 4 PMs designed <strong>Spotty</strong> as a new feature for Spotify. I worked on user research, competitive analysis, UX flows, and prototyping.</p>
 
           <div class="cs-stat-hero">
             <div class="cs-people" role="img" aria-label="8 out of 8 people highlighted">
-              <svg viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="6" r="5.5"/><path d="M4 16a8 8 0 0 1 16 0v14a3 3 0 0 1-3 3v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-4a3 3 0 0 1-3-3Z"/></svg><svg viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="6" r="5.5"/><path d="M4 16a8 8 0 0 1 16 0v14a3 3 0 0 1-3 3v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-4a3 3 0 0 1-3-3Z"/></svg><svg viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="6" r="5.5"/><path d="M4 16a8 8 0 0 1 16 0v14a3 3 0 0 1-3 3v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-4a3 3 0 0 1-3-3Z"/></svg><svg viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="6" r="5.5"/><path d="M4 16a8 8 0 0 1 16 0v14a3 3 0 0 1-3 3v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-4a3 3 0 0 1-3-3Z"/></svg><svg viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="6" r="5.5"/><path d="M4 16a8 8 0 0 1 16 0v14a3 3 0 0 1-3 3v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-4a3 3 0 0 1-3-3Z"/></svg><svg viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="6" r="5.5"/><path d="M4 16a8 8 0 0 1 16 0v14a3 3 0 0 1-3 3v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-4a3 3 0 0 1-3-3Z"/></svg><svg viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="6" r="5.5"/><path d="M4 16a8 8 0 0 1 16 0v14a3 3 0 0 1-3 3v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-4a3 3 0 0 1-3-3Z"/></svg><svg viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="6" r="5.5"/><path d="M4 16a8 8 0 0 1 16 0v14a3 3 0 0 1-3 3v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-4a3 3 0 0 1-3-3Z"/></svg>
+              {people.map(() => (
+                <svg viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="6" r="5.5"/><path d="M4 16a8 8 0 0 1 16 0v14a3 3 0 0 1-3 3v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-4a3 3 0 0 1-3-3Z"/></svg>
+              ))}
             </div>
             <p class="cs-stat-line"><strong>8 of 8</strong> testers found new music just by describing their mood.</p>
           </div>
-
-          <div class="cs-key-insight">
-            <strong>Key insight:</strong> Listeners don&rsquo;t lack music. They lack a way to say what they want <em>right now</em>.
-          </div>
         </section>
 
-        <!-- ===== Problem ===== -->
+        <!-- ===== Problem & research ===== -->
         <section class="cs-section" id="problem">
-          <span class="cs-label">The Problem</span>
-          <h2>Listeners want a companion, not a catalog</h2>
-          <p>People want music that fits their mood throughout the day, with fresh songs mixed in, without having to manage their listening.</p>
-          <div class="cs-hmw">
-            <span>How might we</span>
-            design a lightweight interaction for music lovers to explore new music that matches their mood on the go?
-          </div>
-        </section>
+          <span class="cs-label">Problem &amp; Research</span>
+          <h2>Three needs, one companion</h2>
+          <p>We interviewed <strong>30 Spotify listeners</strong> across the project. Our first round of <strong>8 in-depth interviews</strong> shaped the concept: for most, music runs all day, from getting ready to walking to class, studying, and winding down. Three needs kept coming up. Instead of choosing one, we combined them into Spotty.</p>
 
-        <!-- ===== Research ===== -->
-        <section class="cs-section" id="research">
-          <span class="cs-label">Research</span>
-          <h2>The needs behind every play</h2>
-          <p>We interviewed <strong>30+ frequent listeners</strong>. They love how personal Spotify feels, but discovery lets them down. Three insights stood out:</p>
-
-          <ul class="cs-insights">
-            <li class="is-focus">
-              <span class="cs-tag">Our focus</span>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-              <b>Smarter, contextual discovery</b>
-              Users are tired of repetitive recommendations and want fresh music that fits their current context.
-            </li>
+          <ul class="cs-insights cs-needs">
             <li>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
               <b>Music as an emotional companion</b>
-              Listeners use music to feel energized, soothed, motivated, or less alone throughout the day.
+              Listeners use music to feel energized, soothed, motivated, or less alone.
+              <span class="cs-becomes">In Spotty: a friend who asks how you feel</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              <b>Smarter, contextual discovery</b>
+              Recommendations loop the same songs and miss what listeners need in the moment.
+              <span class="cs-becomes">In Spotty: fresh songs that match your mood</span>
             </li>
             <li>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              <b>Authentic social connection</b>
-              Users want to feel seen and understood through music, but current social tools feel confusing.
+              <b>Authentic connection</b>
+              Listeners want to feel seen and understood through music, not served by a faceless algorithm.
+              <span class="cs-becomes">In Spotty: a two-way chat that learns from you</span>
             </li>
           </ul>
 
-          <div class="cs-quotes">
-            <blockquote class="cs-quote">
-              &ldquo;It&rsquo;s disappointing when a playlist has a certain name but doesn&rsquo;t fit with what I would expect.&rdquo;
-            </blockquote>
-            <blockquote class="cs-quote">
-              &ldquo;AI-generated suggestions keep me in the same kind of loop&hellip; if I&rsquo;m craving something new.&rdquo;
-            </blockquote>
+          <div class="cs-focus">
+            <span class="cs-tag">Together</span>
+            <h3>An emotional companion that connects with you and makes discovery smarter</h3>
+            <div class="cs-quotes">
+              <blockquote class="cs-quote">
+                &ldquo;It&rsquo;s disappointing when a playlist has a certain name but doesn&rsquo;t fit with what I would expect.&rdquo;
+                <cite>Graduate student, picks music by mood every day</cite>
+              </blockquote>
+              <blockquote class="cs-quote">
+                &ldquo;AI-generated suggestions keep me in the same kind of loop&hellip; if I&rsquo;m craving something new.&rdquo;
+                <cite>Student, daily listener who studies to music</cite>
+              </blockquote>
+            </div>
+          </div>
+
+          <div class="cs-also">
+            <span class="cs-also-title">Also heard, outside our scope</span>
+            <div><b>Fairer pay for artists</b>&ldquo;I&rsquo;d be more likely to recommend Spotify if I knew they were paying artists more.&rdquo;</div>
+            <div><b>Cluttered desktop app</b>The desktop home page feels &ldquo;very overwhelming.&rdquo;</div>
+            <div><b>Missing music</b>Indie covers and some licensed soundtracks aren&rsquo;t on Spotify.</div>
+            <div><b>Pricing friction</b>One 7-year user left after failing to verify a student discount.</div>
+          </div>
+
+          <div class="cs-hmw">
+            <span>How might we</span>
+            design a lightweight interaction for music lovers to explore new music that matches their mood on the go?
           </div>
         </section>
 
@@ -154,29 +172,30 @@ const toc = [
           <span class="cs-label">Market Landscape</span>
           <h2>Spotify leads, but no one adapts</h2>
           <div class="cs-split">
-            <p>Spotify is a <strong>leader</strong> in music streaming. Apple Music, YouTube Music, Tidal, SoundCloud, and TikTok each bring niche strengths, but they compete on <strong>access</strong>, not on adapting to the listener.</p>
+            <p>Spotify is a <strong>leader</strong> in music streaming. Apple Music, YouTube Music, Tidal, SoundCloud, and TikTok each bring niche strengths, but they compete on <strong>access and ecosystem</strong>, not on adapting to the listener.</p>
             <img src={img('market-landscape.png')} alt="Market quadrant chart. Leaders: Apple Music and Spotify. Challengers: Amazon Music and YouTube Music. Niche players: Tidal, SoundCloud, and a radio station. Visionaries: TikTok." loading="lazy" />
           </div>
 
-          <h3>Where the market falls short</h3>
-          <ul class="cs-cards is-numbered">
-            <li><span class="n">01</span><b>One-way interactions</b>Recommendations feel transactional, not conversational, limiting emotional connection.</li>
-            <li><span class="n">02</span><b>Surface-level curation</b>Playlists and algorithms personalize by history but miss real-time mood and context.</li>
-            <li><span class="n">03</span><b>Ecosystem over empathy</b>Competitors win on integration or exclusives, not emotionally resonant discovery.</li>
+          <h3>Spotify&rsquo;s own attempt: the AI DJ</h3>
+          <p><strong>4 of 8</strong> first-round listeners brought up Spotify&rsquo;s AI DJ. It plays like a radio host, talking between songs, and they wanted something different:</p>
+          <ul class="cs-dj-quotes">
+            <li>&ldquo;The voice was annoying.&rdquo;</li>
+            <li>&ldquo;I don&rsquo;t like being interrupted.&rdquo;</li>
+            <li>&ldquo;It didn&rsquo;t match my mood.&rdquo;</li>
+            <li>&ldquo;I wish the DJ could take my input, like Siri, and play according to my instructions.&rdquo;</li>
           </ul>
 
+          <div class="cs-vs" role="table" aria-label="AI DJ compared with Spotty">
+            <div class="cs-vs-row cs-vs-head" role="row"><span role="columnheader"></span><span role="columnheader">AI DJ</span><span role="columnheader">Spotty</span></div>
+            <div class="cs-vs-row" role="row"><span role="rowheader">Format</span><span role="cell">Radio-style host</span><span role="cell">One-on-one conversation</span></div>
+            <div class="cs-vs-row" role="row"><span role="rowheader">When it talks</span><span role="cell">Between songs, unasked</span><span role="cell">Only when you ask</span></div>
+            <div class="cs-vs-row" role="row"><span role="rowheader">Feedback</span><span role="cell">None</span><span role="cell">&ldquo;More upbeat,&rdquo; &ldquo;not these&rdquo;</span></div>
+            <div class="cs-vs-row" role="row"><span role="rowheader">Picks based on</span><span role="cell">Listening history</span><span role="cell">How you feel right now</span></div>
+          </div>
+
           <div class="cs-insight">
-            <span>The opportunity: designing a friend</span>
-            A <strong>trusted companion</strong> that listens, understands, and curates with empathy, built from three ideas:
-            <ul>
-              <li>Intimate discovery experience</li>
-              <li>No more endless playlists</li>
-              <li>Small batches of songs from natural conversation</li>
-            </ul>
-            <div class="cs-insight-edge">
-              <div><b>Builds on what Spotify has</b>Existing personalization and AI R&amp;D infrastructure.</div>
-              <div><b>Grows the business</b>More engagement, loyalty, and retention through emotional connection.</div>
-            </div>
+            <span>The opportunity</span>
+            Competitors, and even Spotify&rsquo;s DJ, recommend by what you&rsquo;ve played. <strong>None of them asks how you feel.</strong> Spotty is designed to be that friend: it listens, understands, and curates a small batch of songs from a natural conversation.
           </div>
         </section>
 
@@ -184,41 +203,34 @@ const toc = [
         <section class="cs-section" id="solution">
           <span class="cs-label">Solution</span>
           <h2>Say how you feel, get a fresh batch of songs</h2>
-          <p><strong>Discovery Mode</strong> turns finding music into a quick back-and-forth with Spotty.</p>
+          <p>Spotty turns finding music into a quick back-and-forth. Here&rsquo;s the flow:</p>
 
-          <ul class="cs-cards is-two">
-            <li><b>Ask in your own words</b>&ldquo;Give me study vibes&rdquo; or &ldquo;something like Bad Bunny&rdquo; returns a curated batch of songs.</li>
-            <li><b>Refine with feedback</b>&ldquo;More upbeat&rdquo; or &ldquo;more like this&rdquo; tunes the next batch.</li>
-            <li><b>Start from a prompt</b>Mood, genre, and activity suggestions help if you&rsquo;re not sure what to say.</li>
-            <li><b>Gets smarter over time</b>Learns from your preferences, listening history, time of day, and activity.</li>
-          </ul>
-
-          <article class="cs-next-row cs-concept">
-            <div class="cs-next-text">
-              <h3>Conversational discovery that feels natural and effortless</h3>
-              <ul class="cs-ticks">
-                <li><b>Voice input</b> lets listeners express their mood naturally.</li>
-                <li><b>Play button</b> dives straight into a bite-sized list of picks.</li>
-                <li><b>Song previews</b> make it easy to sample before committing.</li>
-              </ul>
-              <p>Like having a friend queue up tracks that match your vibe.</p>
-            </div>
-            <div class="cs-phone-panel">
-              <img src={img('screens/concept.png')} alt="Early concept: Spotty responds to 'I'm walking home now and I want something retro and upbeat' with a short list of songs by Oasis, The Smiths, and Blur." loading="lazy" />
-            </div>
-          </article>
-
-          <h3>Primary user scenarios</h3>
-          <ul class="cs-scenarios">
-            <li><span class="num">01</span><br />Wants something <strong>new but familiar</strong> while getting ready, studying, commuting, or winding down.</li>
-            <li><span class="num">02</span><br />Is <strong>bored of their usual playlists</strong> and wants fresh songs that still fit their taste.</li>
-          </ul>
+          <ol class="cs-flow">
+            <li>
+              <div class="cs-flow-shot"><img src={img('screens/task1.png')} alt="Spotify Home tab with a green Spotty card asking 'Hey Anna, what are you feeling right now?' with an 'I am feeling...' input." loading="lazy" /></div>
+              <span class="n">01</span>
+              <b>Tell Spotty how you feel</b>
+              A Spotty card on Home asks how you&rsquo;re feeling. Type or speak it in your own words.
+            </li>
+            <li>
+              <div class="cs-flow-shot"><img src={img('screens/task3.png')} alt="Spotty replies to 'I want something mellow to help me unwind and focus' with song cards like Best Part by Daniel Caesar." loading="lazy" /></div>
+              <span class="n">02</span>
+              <b>Get a small batch of songs</b>
+              Spotty replies with a few picks to preview, play, or save. No endless playlists.
+            </li>
+            <li>
+              <div class="cs-flow-shot"><img src={img('screens/task4.png')} alt="The user says 'I didn't really like these songs. I want new songs that are more energizing,' and Spotty replies with new workout tracks." loading="lazy" /></div>
+              <span class="n">03</span>
+              <b>Refine by talking</b>
+              Not quite right? Say &ldquo;more energizing&rdquo; and Spotty tries again.
+            </li>
+          </ol>
         </section>
 
         <!-- ===== Why it's the right bet ===== -->
         <section class="cs-section" id="bet">
           <span class="cs-label">Product Rationale</span>
-          <h2>Why Discovery Mode is the right bet</h2>
+          <h2>Why Spotty is the right bet</h2>
           <div class="cs-bet">
             <div class="cs-bet-card">
               <h3>User adoption &amp; desire</h3>
@@ -230,7 +242,7 @@ const toc = [
               <h3>Ease of use</h3>
               <ul>
                 <li>Mimics natural chat, so there&rsquo;s <strong>no new learning curve</strong>.</li>
-                <li>3&ndash;5 songs per interaction keeps choices manageable.</li>
+                <li>A small batch of songs per reply keeps choices manageable.</li>
               </ul>
             </div>
             <div class="cs-bet-card">
@@ -243,7 +255,7 @@ const toc = [
             <div class="cs-bet-card">
               <h3>Strategic fit</h3>
               <ul>
-                <li>Creates <strong>emotional stickiness</strong>.</li>
+                <li>Creates <strong>emotional stickiness</strong> that drives engagement and retention.</li>
                 <li>Enables two-way emotional discovery competitors don&rsquo;t offer.</li>
               </ul>
             </div>
@@ -253,8 +265,7 @@ const toc = [
         <!-- ===== Lo-fi ===== -->
         <section class="cs-section" id="lofi">
           <span class="cs-label">Low-Fidelity Prototype</span>
-          <h2>Introducing your new friend, &ldquo;Spotty&rdquo;</h2>
-          <p>Our first wireframes tested the core loop: Spotty greets the user, the user shares a vibe, and Spotty responds with recommendations. We used them to answer three questions: <strong>Do users resonate with the greeting? Does Spotty feel like a companion? How do users keep interacting after receiving recommendations?</strong></p>
+          <h2>Testing the core loop</h2>
         </section>
         <figure class="cs-figure">
           <img src={img('lofi-prototype.png')} alt="Four low-fidelity wireframes showing the Discover tab: a greeting with text input, a large avatar face above a recommendation carousel, the avatar reacting, and a refined results view, annotated with the research questions." loading="lazy" />
@@ -264,134 +275,112 @@ const toc = [
         <!-- ===== Hi-fi ===== -->
         <section class="cs-section" id="hifi">
           <span class="cs-label">High-Fidelity Prototype</span>
-          <h2>Refining Discovery Mode</h2>
-          <p>Moving to high fidelity, we made three key changes based on what we learned from the lo-fi round:</p>
-          <ul class="cs-next">
-            <li><b>Reframed the greeting</b>&ldquo;What are you feeling right now?&rdquo; is easier to answer than &ldquo;What&rsquo;s your vibe today?&rdquo;</li>
-            <li><b>Added mood options</b>Tappable suggestions like &ldquo;Something mellow to help me unwind and focus&rdquo; reduce cognitive load.</li>
-            <li><b>Made the avatar smaller and less distracting</b>Spotty stays present as a companion while the music takes center stage.</li>
-          </ul>
+          <h2>What changed in high fidelity</h2>
+          <a class="cs-btn is-outline" href={prototypeUrl} target="_blank" rel="noopener">Open the clickable prototype in Figma <span aria-hidden="true">&#8599;</span></a>
         </section>
         <figure class="cs-figure">
-          <img src={img('hifi-prototype.png')} alt="High-fidelity prototype: the greeting screen with mood suggestion chips and keyboard, and the results screen where Spotty responds to 'I want songs that will get me energized for a workout' with track cards." loading="lazy" />
-          <figcaption>Hi-fi screens: the greeting with mood suggestions, and Spotty&rsquo;s response with a batch of recommendations.</figcaption>
+          <img src={img('hifi-prototype.png')} alt="High-fidelity prototype, annotated with three changes: a reframed greeting ('what are you feeling right now?') to make it easier to respond, mood options to reduce cognitive load, and a smaller, less distracting avatar on the results screen." loading="lazy" />
+          <figcaption>Hi-fi screens: the greeting with mood suggestions, and Spotty&rsquo;s reply with a batch of recommendations.</figcaption>
         </figure>
 
         <!-- ===== Testing ===== -->
         <section class="cs-section" id="testing">
           <span class="cs-label">Usability Testing</span>
-          <h2>Experiencing the prototype</h2>
-          <p>We tested the hi-fi prototype with <strong>8 users</strong> across four tasks.</p>
+          <h2>Putting Spotty in front of listeners</h2>
+
+          <dl class="cs-test-setup">
+            <div><dt>Participants</dt><dd>8 users</dd></div>
+            <div><dt>Tasks</dt><dd>4 tasks</dd></div>
+            <div><dt>Prototype</dt><dd>Hi-fi, clickable</dd></div>
+          </dl>
 
           <div class="cs-task-cards">
             <article class="cs-task">
-              <div class="cs-phone-panel">
-                <img src={img('screens/task1.png')} alt="Spotify Home tab with a green Spotty widget asking 'Hey Anna, what are you feeling right now?' with an 'I am feeling...' input." loading="lazy" />
+              <div class="cs-task-shot">
+                <img src={img('screens/task1-focus.png')} alt="Close-up of the Spotty card on Spotify Home, highlighted: 'Hey Anna, what are you feeling right now?' with an 'I am feeling...' input." loading="lazy" />
               </div>
               <div class="cs-task-body">
                 <div class="task">Task 1</div>
-                <h3>Finding the entry point &amp; first impressions of Spotty</h3>
+                <h3>Find Spotty &amp; share first impressions</h3>
                 <div class="cs-result">
                   <span class="icon" aria-hidden="true">&#x2713;</span>
-                  <p><span class="num">6/8</span> users identified the widget quickly.</p>
+                  <p><span class="num">6/8</span> users found the Spotty card quickly.</p>
                 </div>
                 <div class="cs-result is-neg">
                   <span class="icon" aria-hidden="true">!</span>
-                  <p>While some appreciated the friendly visual, others found it <strong>irrelevant</strong>, unclear, or visually off-putting.</p>
+                  <p>Some liked the friendly visual; others found it <strong>irrelevant</strong>, unclear, or off-putting.</p>
                 </div>
               </div>
             </article>
 
             <article class="cs-task">
-              <div class="cs-phone-panel">
-                <img src={img('screens/task2.png')} alt="Discovery Mode greeting: 'Hey Anna, what are you feeling right now?' with mood suggestion chips above the keyboard." loading="lazy" />
+              <div class="cs-task-shot">
+                <img src={img('screens/task2-focus.png')} alt="Close-up of the mood suggestion chips and text input, highlighted: 'Something mellow to help me unwind and focus'." loading="lazy" />
               </div>
               <div class="cs-task-body">
                 <div class="task">Task 2</div>
-                <h3>Finding music by expressing a mood</h3>
+                <h3>Find music by expressing a mood</h3>
                 <div class="cs-result">
                   <span class="icon" aria-hidden="true">&#x2713;</span>
-                  <p><span class="num">8/8</span> users completed the task successfully.</p>
+                  <p><span class="num">8/8</span> users completed the task.</p>
                 </div>
                 <div class="cs-result is-neg">
                   <span class="icon" aria-hidden="true">!</span>
-                  <p>Lack of guidance made users unsure what kinds of freeform input would be understood.</p>
+                  <p>Users weren&rsquo;t sure what kinds of freeform input Spotty would understand.</p>
                 </div>
               </div>
             </article>
 
             <article class="cs-task">
-              <div class="cs-phone-panel">
-                <img src={img('screens/task3.png')} alt="Spotty's response to 'I want something mellow to help me unwind and focus', showing recommended tracks like Best Part by Daniel Caesar." loading="lazy" />
+              <div class="cs-task-shot">
+                <img src={img('screens/task3-focus.png')} alt="Close-up of Spotty's recommended song cards, highlighted: Best Part by Daniel Caesar and Goodie Bag by Still Woozy." loading="lazy" />
               </div>
               <div class="cs-task-body">
                 <div class="task">Task 3</div>
-                <h3>Getting recommendations from mood input</h3>
+                <h3>Get recommendations from a mood</h3>
                 <div class="cs-result is-mixed">
                   <span class="icon" aria-hidden="true">?</span>
-                  <p>Users expressed doubt about how well the recommendations aligned with their taste.</p>
+                  <p>Users doubted how well the picks matched their taste.</p>
                 </div>
                 <div class="cs-result is-neg">
                   <span class="icon" aria-hidden="true">!</span>
-                  <p><span class="num">7/8</span> users were disappointed that only three songs were recommended.</p>
+                  <p><span class="num">7/8</span> users wanted more than three songs.</p>
                 </div>
               </div>
             </article>
+
             <article class="cs-task">
-              <div class="cs-phone-panel">
-                <img src={img('screens/task4.png')} alt="Follow-up in Discovery Mode: the user says 'I didn't really like these songs. I want new songs that are more energizing,' and Spotty replies with three new workout tracks like New York 93 by Surf Curse." loading="lazy" />
+              <div class="cs-task-shot">
+                <img src={img('screens/task4-focus.png')} alt="Close-up of the chat, highlighted: the user says 'I didn't really like these songs. I want new songs that are more energizing.' Spotty replies 'Here are three more energizing songs that are perfect for a workout.'" loading="lazy" />
               </div>
               <div class="cs-task-body">
                 <div class="task">Task 4</div>
-                <h3>Refining recommendations with follow-up prompts</h3>
+                <h3>Refine with a follow-up</h3>
                 <div class="cs-result">
                   <span class="icon" aria-hidden="true">&#x2713;</span>
-                  <p><span class="num">8/8</span> users completed the task and liked being able to give Spotty feedback.</p>
+                  <p><span class="num">8/8</span> users completed the task and liked giving Spotty feedback.</p>
                 </div>
                 <div class="cs-result is-neg">
                   <span class="icon" aria-hidden="true">!</span>
-                  <p><span class="num">6/8</span> users felt Spotty&rsquo;s smaller presence reduced the sense of companionship.</p>
+                  <p><span class="num">6/8</span> users felt Spotty&rsquo;s smaller size made it feel less like a companion.</p>
                 </div>
               </div>
             </article>
-          </div>
-        </section>
-
-        <!-- ===== Success metrics ===== -->
-        <section class="cs-section" id="metrics">
-          <span class="cs-label">Success Metrics</span>
-          <h2>Measuring the impact of Discovery Mode</h2>
-          <div class="cs-northstar">
-            <span class="cs-metric-tag">North Star</span>
-            <p class="cs-northstar-metric">% of weekly active users who start <strong>at least one Discovery Mode session</strong> per week</p>
-          </div>
-          <div class="cs-metrics">
-            <div class="cs-metric">
-              <span class="cs-metric-tag">Meaningful engagement</span>
-              <p><strong>Average session duration</strong> in Discovery Mode, plus average <strong>time spent per recommendation card</strong></p>
-            </div>
-            <div class="cs-metric">
-              <span class="cs-metric-tag">Retention &amp; viability</span>
-              <p>Change in <strong>satisfaction scores</strong> among users who use Discovery Mode at least 3 times a month</p>
-            </div>
-            <div class="cs-metric">
-              <span class="cs-metric-tag">Bottom of the funnel</span>
-              <p>Number and % of <strong>total song saves</strong> that happen within Discovery Mode</p>
-            </div>
           </div>
         </section>
 
         <!-- ===== Next steps ===== -->
         <section class="cs-section" id="next">
           <span class="cs-label">Where We Go From Here</span>
-          <h2>Key actions driven by what we learned</h2>
+          <h2>What we&rsquo;d change based on testing</h2>
 
           <div class="cs-next-rows">
             <article class="cs-next-row">
               <div class="cs-next-text">
                 <div class="n">01</div>
+                <span class="cs-evidence">7/8 wanted more than 3 songs</span>
                 <h3>Expand recommendations &amp; auto-play</h3>
-                <p>Increase batches from 3 to <strong>5&ndash;8 songs</strong> and <strong>auto-play the first track</strong> to boost discovery and immersion.</p>
+                <p>Grow batches to <strong>5&ndash;8 songs</strong> and <strong>auto-play the first track</strong>.</p>
               </div>
               <div class="cs-phone-panel is-screen">
                 <img src={img('screens/next1.png')} alt="Results screen with a now-playing bar at the bottom auto-playing Best Part by Daniel Caesar." loading="lazy" />
@@ -401,8 +390,9 @@ const toc = [
             <article class="cs-next-row">
               <div class="cs-next-text">
                 <div class="n">02</div>
-                <h3>Enable avatar customization</h3>
-                <p>Let users <strong>personalize Spotty&rsquo;s appearance</strong> to strengthen identity, connection, and emotional investment.</p>
+                <span class="cs-evidence">6/8 missed the companion feel</span>
+                <h3>Let users customize Spotty</h3>
+                <p>Let listeners <strong>personalize how Spotty looks</strong> to build connection and emotional investment.</p>
               </div>
               <div class="cs-phone-panel is-screen">
                 <img src={img('screens/next2.png')} alt="Avatar customization screen with tabs for skin, hairstyle, and brows, a color palette, and hairstyle options." loading="lazy" />
@@ -412,8 +402,9 @@ const toc = [
             <article class="cs-next-row">
               <div class="cs-next-text">
                 <div class="n">03</div>
-                <h3>Introduce rotating prompt examples</h3>
-                <p>Provide playful, <strong>rotating prompt suggestions</strong> during early sessions to make prompting intuitive and less intimidating.</p>
+                <span class="cs-evidence">Unsure what to type</span>
+                <h3>Rotate prompt examples</h3>
+                <p>Show playful, <strong>rotating prompt suggestions</strong> in early sessions so prompting feels easy.</p>
               </div>
               <div class="cs-phone-panel is-screen">
                 <img src={img('screens/next3a.png')} alt="Prompt suggestions: 'Some Indie R&B for a nighttime unwind' and 'Some lofi ghibli music to help me focus'." loading="lazy" />
@@ -423,20 +414,47 @@ const toc = [
           </div>
         </section>
 
+        <!-- ===== Success metrics ===== -->
+        <section class="cs-section" id="metrics">
+          <span class="cs-label">Success Metrics</span>
+          <h2>How we&rsquo;d measure success</h2>
+          <p>We had no baseline data, so the targets below are <strong>estimates</strong> to validate after launch.</p>
+          <div class="cs-northstar">
+            <span class="cs-metric-tag">North Star</span>
+            <p class="cs-northstar-metric">% of weekly active users who start <strong>at least one Spotty session</strong> per week</p>
+            <p class="cs-target">Target: 10% of WAU within 6 months <em>(est.)</em></p>
+          </div>
+          <div class="cs-metrics">
+            <div class="cs-metric">
+              <span class="cs-metric-tag">Meaningful engagement</span>
+              <p><strong>Average session length</strong> with Spotty, plus <strong>time spent per recommendation card</strong></p>
+              <p class="cs-target">Target: 3+ min per session <em>(est.)</em></p>
+            </div>
+            <div class="cs-metric">
+              <span class="cs-metric-tag">Retention &amp; viability</span>
+              <p>Change in <strong>satisfaction scores</strong> among users who use Spotty 3+ times a month</p>
+              <p class="cs-target">Target: +5 pts vs. non-users <em>(est.)</em></p>
+            </div>
+            <div class="cs-metric">
+              <span class="cs-metric-tag">Bottom of the funnel</span>
+              <p>Number and % of <strong>song saves</strong> that happen in Spotty</p>
+              <p class="cs-target">Target: 10% of new-song saves <em>(est.)</em></p>
+            </div>
+          </div>
+        </section>
+
         <!-- ===== Learnings ===== -->
         <section class="cs-section" id="learnings">
           <span class="cs-label">Reflection</span>
           <h2>What I learned</h2>
           <div class="cs-learnings">
             <div class="cs-learning">
-              <h3>Designing with AI opened up a new way of thinking</h3>
-              <p>This was my first time designing a product meant to be built around AI, and I had a lot of fun with it. Designing for a conversation instead of a fixed flow meant thinking about what users might say, how the system should respond, and how to build trust along the way.</p>
-              <p>With more time and expertise, I&rsquo;d love to go deeper into how AI can tailor recommendations to each listener, making better use of the details Spotify already has, like listening history, habits, and context, so the experience feels even more personal.</p>
+              <h3>Designing for AI means designing a conversation</h3>
+              <p>My first AI product meant planning for what users might say, not just where they&rsquo;d tap. Next time, I&rsquo;d go deeper on using the data Spotify already has to make every reply feel personal.</p>
             </div>
             <div class="cs-learning">
               <h3>The best ideas are built together</h3>
-              <p>Brainstorming with several people brought perspectives I wouldn&rsquo;t have reached on my own. Hearing how others think broadened my view, and it also showed me how ideas get better when they&rsquo;re shared: one person&rsquo;s idea becomes a starting point that someone else can build on.</p>
-              <p>Working toward the same goal, we could take each other&rsquo;s ideas further than any of us would have alone.</p>
+              <p>Brainstorming with several people broadened my view, and one person&rsquo;s idea often became the starting point for a better one.</p>
             </div>
           </div>
         </section>
